@@ -1,7 +1,7 @@
 {
-  "client_id": "https://darinarrick.github.io/ziprecruiter-mcp-client/client.json",
+  "client_id": "https://darinarrick.github.io/ziprecruiter-mcp-client1/client.json",
   "client_name": "Personal Infrastructure Job Search",
-  "client_uri": "https://github.com/darinarrick/ziprecruiter-mcp-client",
+  "client_uri": "https://github.com/darinarrick/ziprecruiter-mcp-client1",
   "redirect_uris": [
     "http://127.0.0.1:8765/callback"
   ],
@@ -9,9 +9,7 @@
     "authorization_code",
     "refresh_token"
   ],
-  "response_types": [
-    "code"
-  ],
+  "response_types": ["code"],
   "token_endpoint_auth_method": "none",
   "scope": "mcp:search"
 }
